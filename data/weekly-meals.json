@@ -1,6 +1,6 @@
 {
-  "weekOf": "December 20, 2026",
-  "lastUpdated": "2026-12-19T07:00:00-05:00",
+  "weekOf": "December 27, 2026",
+  "lastUpdated": "2026-12-26T07:00:00-05:00",
   "macroTarget": {
     "calories": 2100,
     "protein": 160,
@@ -464,89 +464,84 @@
   "topDeals": {
     "harristeeter": [
       {
-        "item": "EZ Peel white shrimp, 21\u201330 count",
-        "price": "$7.99/lb through Dec 24, 2026; VIC/member price; confirm Belmont",
-        "type": "seafood"
+        "item": "93% lean ground beef",
+        "price": "$5.99/lb Dec 26\u201329 public NC ad; confirm Belmont/VIC terms",
+        "type": "beef"
       },
       {
-        "item": "Wild Alaska sockeye salmon fillets",
-        "price": "$10.99/lb through Dec 24, 2026; member price; confirm Belmont",
-        "type": "seafood"
-      },
-      {
-        "item": "Organic Farmer Focus boneless chicken breast",
-        "price": "$9.99/lb public NC circular through Dec 24; not the value pick versus ALDI chicken",
+        "item": "Boneless chicken breast value pack",
+        "price": "$2.59/lb Dec 23\u201329 public NC ad; confirm Belmont/VIC terms",
         "type": "chicken"
       },
       {
-        "item": "Prime ground beef",
-        "price": "$6.99/lb through Dec 24, 2026; member price; verify fat percentage",
-        "type": "beef"
+        "item": "Wild-caught sockeye salmon",
+        "price": "$10.99/lb Dec 23\u201329 public NC ad; confirm Belmont/VIC terms",
+        "type": "seafood"
+      },
+      {
+        "item": "Wild-caught Argentine shrimp",
+        "price": "$9.99/lb Dec 26\u201329 public NC ad; confirm Belmont/VIC terms",
+        "type": "seafood"
       }
     ],
     "aldi": [
       {
-        "item": "Fresh chicken breasts",
-        "price": "$1.69/lb Dec 16\u201322 NC regional ad; verify Belmont shelf tag",
+        "item": "Family-pack boneless skinless chicken breasts",
+        "price": "$1.99/lb Dec 23\u201329 NC regional ad; verify Belmont shelf tag",
         "type": "chicken"
       },
       {
-        "item": "Perdue chicken drumsticks",
-        "price": "$0.79/lb Dec 16\u201322 NC regional ad; remove skin for Jmo portions",
+        "item": "93% organic grass-fed ground beef",
+        "price": "$5.99/lb in a 4 lb package ($23.96), Dec 23\u201329 regional ad; verify Belmont availability",
+        "type": "beef"
+      },
+      {
+        "item": "Organic whole chicken",
+        "price": "$2.79/lb Dec 23\u201329 regional ad; remove skin and portion cooked meat if using",
         "type": "chicken"
-      },
-      {
-        "item": "Morton's of Omaha petite beef tender",
-        "price": "$6.99/lb Dec 16\u201322 regional ad; availability varies by store",
-        "type": "beef"
-      },
-      {
-        "item": "Specially Selected 100% Wagyu ground beef",
-        "price": "$4.99/lb Dec 16\u201322 regional ad; richer option, portion and drain carefully",
-        "type": "beef"
       }
     ]
   },
   "freezerRecommendations": [
     {
-      "item": "ALDI fresh chicken breasts",
-      "reason": "Best verified lean-protein value this week; portion into 2\u20132.5 lb family dinner packs before freezing.",
-      "pricePerLb": "$1.69/lb Dec 16\u201322 NC regional ad; verify Belmont shelf tag"
+      "item": "ALDI family-pack chicken breasts",
+      "reason": "Best verified lean-protein value; portion into 2\u20132.5 lb dinner packs and freeze flat.",
+      "pricePerLb": "$1.99/lb Dec 23\u201329 NC regional ad; verify Belmont shelf tag"
     },
     {
-      "item": "HT EZ Peel white shrimp",
-      "reason": "Fast, lean dinner backup; freeze in 2.5 lb recipe portions and thaw overnight.",
-      "pricePerLb": "$7.99/lb through Dec 24; VIC/member price; confirm Belmont"
+      "item": "ALDI 93% organic grass-fed ground beef",
+      "reason": "Four-pound package covers two dinners; freeze half flat immediately in a labeled 2 lb pack.",
+      "pricePerLb": "$5.99/lb Dec 23\u201329 regional ad; verify Belmont availability"
     },
     {
-      "item": "ALDI chicken drumsticks",
-      "reason": "Budget backup only when skin is removed and cooked meat is portioned; freeze in fajita-seasoned meal bags.",
-      "pricePerLb": "$0.79/lb Dec 16\u201322 NC regional ad; verify Belmont package"
+      "item": "HT sockeye salmon",
+      "reason": "Freeze individually wrapped portions for an easy higher-protein fish night.",
+      "pricePerLb": "$10.99/lb Dec 23\u201329 public NC ad; confirm Belmont/VIC terms"
     }
   ],
   "meals": [
     {
       "id": "meal-001",
-      "name": "ALDI Lemon Herb Chicken, Sweet Potato & Green Bean Plates",
+      "name": "ALDI Sheet-Pan Chicken, Sweet Potato & Broccoli",
       "store": "ALDI",
-      "salePrice": "Fresh chicken breasts: $1.69/lb in the Dec 16\u201322 NC regional ad; verify Belmont shelf tag",
+      "salePrice": "Family-pack boneless skinless chicken breasts: $1.99/lb, Dec 23\u201329 NC regional ad; verify Belmont shelf tag",
       "proteinType": "chicken",
       "protein": "Boneless skinless chicken breast",
       "proteinOzPerServing": 5,
-      "vegetable": "Green beans and Brussels sprouts",
+      "vegetable": "Broccoli and carrots",
       "carb": "Roasted sweet potatoes",
       "servings": 5,
       "prepTime": 30,
-      "estimatedCost": 20,
-      "dealHighlight": "Best low-cost lean-protein anchor of the week.",
-      "macroFit": "A 5 oz cooked chicken portion, measured olive oil, and sweet potato keeps dinner high-protein without spending the whole fat budget.",
+      "estimatedCost": 21,
+      "dealHighlight": "Best weekly lean-protein value.",
+      "macroFit": "Five ounces cooked chicken, a measured sweet potato portion, and lots of vegetables make this an easy high-protein dinner.",
       "macroPerServing": {
-        "calories": 485,
+        "calories": 480,
         "protein": 49,
-        "carbs": 48,
+        "carbs": 46,
         "fat": 11
       },
-      "image": "https://source.unsplash.com/900x675/?lemon,chicken,sweet-potato,green-beans",
+      "image": "https://source.unsplash.com/900x675/?chicken,sweet-potato,broccoli",
       "ingredients": [
         {
           "name": "Boneless skinless chicken breasts",
@@ -559,58 +554,53 @@
           "unit": "lb"
         },
         {
-          "name": "Fresh green beans",
-          "quantity": 1.5,
-          "unit": "lb"
-        },
-        {
-          "name": "Brussels sprouts",
-          "quantity": 1.5,
-          "unit": "lb"
-        },
-        {
-          "name": "Lemons",
+          "name": "Broccoli florets",
           "quantity": 2,
-          "unit": "each"
+          "unit": "lb"
         },
         {
-          "name": "Garlic, Italian seasoning, olive oil",
+          "name": "Baby carrots",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "name": "Lemon, garlic, smoked paprika",
           "quantity": 1,
           "unit": "set"
         }
       ],
       "instructions": [
-        "Roast sweet potatoes, Brussels sprouts, and green beans with 1 tbsp measured olive oil.",
-        "Season chicken with lemon, garlic, Italian seasoning, salt, and pepper; grill, air-fry, or bake until cooked through.",
-        "Serve each plate with 5 oz cooked chicken, measured sweet potato, and a generous vegetable portion."
+        "Roast cubed sweet potatoes, broccoli, and carrots with 1 tbsp measured oil.",
+        "Season chicken with lemon, garlic, paprika, salt, and pepper; roast or air-fry until cooked through.",
+        "Serve 5 oz cooked chicken with measured potatoes and vegetables."
       ]
     },
     {
       "id": "meal-002",
-      "name": "HT Garlic Shrimp Brown Rice Bowls",
+      "name": "HT 93% Lean Beef Taco Rice Bowls",
       "store": "Harris Teeter",
-      "salePrice": "EZ Peel white shrimp, 21\u201330 count: $7.99/lb through Dec 24 (VIC/member price; confirm Belmont)",
-      "proteinType": "seafood",
-      "protein": "EZ Peel white shrimp",
-      "proteinOzPerServing": 6,
-      "vegetable": "Broccoli, bell peppers, and zucchini",
+      "salePrice": "Harris Teeter 93% lean ground beef: $5.99/lb, Dec 26\u201329 public NC ad; confirm Belmont/VIC terms",
+      "proteinType": "beef",
+      "protein": "93% lean ground beef",
+      "proteinOzPerServing": 4,
+      "vegetable": "Peppers, onions, romaine, and salsa",
       "carb": "Brown rice and black beans",
       "servings": 5,
       "prepTime": 25,
-      "estimatedCost": 29,
-      "dealHighlight": "Fast, lean seafood night while shrimp is the cleanest verified HT protein deal.",
-      "macroFit": "Six ounces shrimp supplies roughly 35\u201340g protein; use 3/4 cup cooked rice and 1/3 cup beans for the carb base.",
+      "estimatedCost": 30,
+      "dealHighlight": "Lean ground-beef taco night without torpedoing the fat target.",
+      "macroFit": "A 4 oz cooked beef portion plus beans gives a protein-forward bowl; use Greek yogurt instead of sour cream.",
       "macroPerServing": {
-        "calories": 510,
-        "protein": 46,
-        "carbs": 60,
-        "fat": 9
+        "calories": 515,
+        "protein": 45,
+        "carbs": 58,
+        "fat": 12
       },
-      "image": "https://source.unsplash.com/900x675/?shrimp,brown-rice,bowl",
+      "image": "https://source.unsplash.com/900x675/?beef,taco,rice,bowl",
       "ingredients": [
         {
-          "name": "EZ Peel white shrimp",
-          "quantity": 2.5,
+          "name": "93% lean ground beef",
+          "quantity": 2,
           "unit": "lb"
         },
         {
@@ -620,194 +610,6 @@
         },
         {
           "name": "Black beans",
-          "quantity": 2,
-          "unit": "cans"
-        },
-        {
-          "name": "Broccoli florets",
-          "quantity": 2,
-          "unit": "lb"
-        },
-        {
-          "name": "Bell peppers",
-          "quantity": 3,
-          "unit": "each"
-        },
-        {
-          "name": "Zucchini",
-          "quantity": 2,
-          "unit": "each"
-        },
-        {
-          "name": "Lime, garlic, chili powder",
-          "quantity": 1,
-          "unit": "set"
-        }
-      ],
-      "instructions": [
-        "Cook brown rice and warm drained black beans.",
-        "Saut\u00e9 peppers, zucchini, and broccoli with a small amount of oil until crisp-tender.",
-        "Season shrimp with garlic, lime, and chili powder; cook just until opaque.",
-        "Build measured bowls with rice, beans, vegetables, and shrimp."
-      ]
-    },
-    {
-      "id": "meal-003",
-      "name": "ALDI Petite Beef Tender Potato & Mushroom Plates",
-      "store": "ALDI",
-      "salePrice": "Morton's of Omaha petite beef tender: $6.99/lb in the Dec 16\u201322 regional ad; availability may vary by Belmont store",
-      "proteinType": "beef",
-      "protein": "Petite beef tender",
-      "proteinOzPerServing": 4,
-      "vegetable": "Mushrooms, broccoli, and mixed greens",
-      "carb": "Roasted red potatoes",
-      "servings": 5,
-      "prepTime": 30,
-      "estimatedCost": 31,
-      "dealHighlight": "A leaner holiday-week steak option without turning dinner into a rib-roast situation.",
-      "macroFit": "Keep Jmo at 4 oz cooked beef, use mustard or chimichurri-style herbs instead of butter, and pair with a measured potato portion.",
-      "macroPerServing": {
-        "calories": 505,
-        "protein": 43,
-        "carbs": 47,
-        "fat": 15
-      },
-      "image": "https://source.unsplash.com/900x675/?beef-tenderloin,potatoes,broccoli",
-      "ingredients": [
-        {
-          "name": "Petite beef tender",
-          "quantity": 2,
-          "unit": "lb"
-        },
-        {
-          "name": "Red potatoes",
-          "quantity": 2.5,
-          "unit": "lb"
-        },
-        {
-          "name": "Mushrooms",
-          "quantity": 16,
-          "unit": "oz"
-        },
-        {
-          "name": "Broccoli florets",
-          "quantity": 1.5,
-          "unit": "lb"
-        },
-        {
-          "name": "Mixed greens",
-          "quantity": 1,
-          "unit": "large box"
-        },
-        {
-          "name": "Garlic, rosemary, Dijon mustard",
-          "quantity": 1,
-          "unit": "set"
-        }
-      ],
-      "instructions": [
-        "Roast potato wedges and broccoli with measured oil.",
-        "Season beef with garlic, rosemary, salt, and pepper; sear and rest before slicing.",
-        "Saut\u00e9 mushrooms in the same pan with a splash of broth or water.",
-        "Serve sliced beef with potatoes, mushrooms, broccoli, greens, and Dijon."
-      ]
-    },
-    {
-      "id": "meal-004",
-      "name": "HT Sockeye Salmon Quinoa & Asparagus",
-      "store": "Harris Teeter",
-      "salePrice": "Wild Alaska sockeye salmon fillets: $10.99/lb through Dec 24 (member price; confirm Belmont)",
-      "proteinType": "seafood",
-      "protein": "Wild Alaska sockeye salmon",
-      "proteinOzPerServing": 5,
-      "vegetable": "Asparagus and cucumber-tomato salad",
-      "carb": "Quinoa",
-      "servings": 5,
-      "prepTime": 25,
-      "estimatedCost": 42,
-      "dealHighlight": "Higher-cost fish night, but the verified sale makes it reasonable for one dinner.",
-      "macroFit": "Salmon contributes healthy fat, so skip extra oil; a 5 oz portion plus 3/4 cup cooked quinoa lands as a satisfying training-day dinner.",
-      "macroPerServing": {
-        "calories": 535,
-        "protein": 42,
-        "carbs": 45,
-        "fat": 20
-      },
-      "image": "https://source.unsplash.com/900x675/?sockeye,salmon,quinoa,asparagus",
-      "ingredients": [
-        {
-          "name": "Sockeye salmon fillets",
-          "quantity": 2.25,
-          "unit": "lb"
-        },
-        {
-          "name": "Quinoa, dry",
-          "quantity": 1.5,
-          "unit": "cups"
-        },
-        {
-          "name": "Asparagus",
-          "quantity": 2,
-          "unit": "lb"
-        },
-        {
-          "name": "Cucumbers",
-          "quantity": 2,
-          "unit": "each"
-        },
-        {
-          "name": "Grape tomatoes",
-          "quantity": 1,
-          "unit": "pint"
-        },
-        {
-          "name": "Lemons, dill, garlic",
-          "quantity": 1,
-          "unit": "set"
-        }
-      ],
-      "instructions": [
-        "Cook quinoa according to package directions.",
-        "Bake salmon and asparagus with lemon, dill, garlic, salt, and pepper until salmon flakes easily.",
-        "Make cucumber-tomato salad with lemon and vinegar.",
-        "Serve 5 oz cooked salmon with measured quinoa, asparagus, and salad."
-      ]
-    },
-    {
-      "id": "meal-005",
-      "name": "ALDI Skinless Drumstick Fajita Bowls",
-      "store": "ALDI",
-      "salePrice": "Perdue chicken drumsticks: $0.79/lb in the Dec 16\u201322 regional ad; remove skin and verify Belmont package",
-      "proteinType": "chicken",
-      "protein": "Skinless chicken drumsticks",
-      "proteinOzPerServing": 5,
-      "vegetable": "Peppers, onions, romaine, and salsa",
-      "carb": "Brown rice and pinto beans",
-      "servings": 5,
-      "prepTime": 35,
-      "estimatedCost": 18,
-      "dealHighlight": "The budget play: skin off, meat weighed after cooking, and nobody gets surprised by the fat math.",
-      "macroFit": "Use a 5 oz cooked, skinless portion for Jmo; beans and rice provide controlled carbs while the family can add extra rice as needed.",
-      "macroPerServing": {
-        "calories": 500,
-        "protein": 42,
-        "carbs": 56,
-        "fat": 12
-      },
-      "image": "https://source.unsplash.com/900x675/?chicken,fajita,rice,bowl",
-      "ingredients": [
-        {
-          "name": "Chicken drumsticks",
-          "quantity": 4,
-          "unit": "lb"
-        },
-        {
-          "name": "Brown rice, cooked",
-          "quantity": 4,
-          "unit": "cups"
-        },
-        {
-          "name": "Pinto beans",
           "quantity": 2,
           "unit": "cans"
         },
@@ -827,50 +629,110 @@
           "unit": "packs"
         },
         {
-          "name": "Salsa, lime, cumin, chili powder",
+          "name": "Salsa, non-fat Greek yogurt, taco seasoning",
           "quantity": 1,
           "unit": "set"
         }
       ],
       "instructions": [
-        "Remove skin before or after roasting; season drumsticks with cumin, chili powder, lime, salt, and pepper and roast until cooked through.",
-        "Pull meat from bones and weigh portions after cooking.",
-        "Saut\u00e9 peppers and onions; warm rice and pinto beans.",
-        "Build bowls with romaine, chicken, vegetables, rice, beans, salsa, and lime."
+        "Brown beef with taco seasoning and drain if needed.",
+        "Saut\u00e9 peppers and onions; warm rice and black beans.",
+        "Build bowls with romaine, measured rice and beans, beef, salsa, and Greek yogurt."
       ]
     },
     {
-      "id": "meal-006",
-      "name": "ALDI Wagyu Taco Sweet Potato Skillets",
-      "store": "ALDI",
-      "salePrice": "Specially Selected 100% Wagyu ground beef: $4.99/lb in the Dec 16\u201322 regional ad; use a leaner swap if available",
-      "proteinType": "beef",
-      "protein": "Wagyu ground beef",
-      "proteinOzPerServing": 4,
-      "vegetable": "Zucchini, peppers, spinach, and salsa",
-      "carb": "Roasted sweet potato",
+      "id": "meal-003",
+      "name": "HT Sockeye Salmon Quinoa & Green Beans",
+      "store": "Harris Teeter",
+      "salePrice": "Wild-caught sockeye salmon: $10.99/lb, Dec 23\u201329 public NC ad; confirm Belmont/VIC terms",
+      "proteinType": "seafood",
+      "protein": "Wild-caught sockeye salmon",
+      "proteinOzPerServing": 5,
+      "vegetable": "Green beans and cucumber-tomato salad",
+      "carb": "Quinoa",
       "servings": 5,
-      "prepTime": 30,
-      "estimatedCost": 28,
-      "dealHighlight": "A family taco night option, intentionally portion-controlled because Wagyu is richer.",
-      "macroFit": "Drain thoroughly; Jmo gets 4 oz cooked meat, no cheese, and a larger vegetable volume to preserve the daily fat target.",
+      "prepTime": 25,
+      "estimatedCost": 42,
+      "dealHighlight": "One higher-quality fish night while salmon is discounted.",
+      "macroFit": "Salmon brings healthy fat, so keep added oil minimal and use 3/4 cup cooked quinoa for the complex-carb portion.",
       "macroPerServing": {
-        "calories": 520,
-        "protein": 39,
-        "carbs": 49,
+        "calories": 535,
+        "protein": 42,
+        "carbs": 46,
         "fat": 20
       },
-      "image": "https://source.unsplash.com/900x675/?beef,taco,sweet-potato,skillet",
+      "image": "https://source.unsplash.com/900x675/?salmon,quinoa,green-beans",
       "ingredients": [
         {
-          "name": "Wagyu ground beef",
+          "name": "Sockeye salmon fillets",
+          "quantity": 2.25,
+          "unit": "lb"
+        },
+        {
+          "name": "Quinoa, dry",
+          "quantity": 1.5,
+          "unit": "cups"
+        },
+        {
+          "name": "Fresh green beans",
           "quantity": 2,
           "unit": "lb"
         },
         {
-          "name": "Sweet potatoes",
-          "quantity": 2.5,
+          "name": "Cucumbers",
+          "quantity": 2,
+          "unit": "each"
+        },
+        {
+          "name": "Grape tomatoes",
+          "quantity": 1,
+          "unit": "pint"
+        },
+        {
+          "name": "Lemon, dill, garlic",
+          "quantity": 1,
+          "unit": "set"
+        }
+      ],
+      "instructions": [
+        "Cook quinoa according to package directions.",
+        "Bake salmon with lemon, dill, garlic, salt, and pepper until it flakes easily.",
+        "Steam green beans and toss cucumber-tomato salad with lemon and vinegar.",
+        "Serve 5 oz cooked salmon with quinoa and vegetables."
+      ]
+    },
+    {
+      "id": "meal-004",
+      "name": "ALDI 93% Beef & Veggie Pasta Skillet",
+      "store": "ALDI",
+      "salePrice": "Fresh family-pack 93% organic grass-fed ground beef: $5.99/lb in Dec 23\u201329 regional ad (4 lb pack); verify Belmont availability",
+      "proteinType": "beef",
+      "protein": "93% lean ground beef",
+      "proteinOzPerServing": 4,
+      "vegetable": "Zucchini, mushrooms, spinach, and tomatoes",
+      "carb": "Whole-wheat pasta",
+      "servings": 5,
+      "prepTime": 30,
+      "estimatedCost": 34,
+      "dealHighlight": "Use the value pack for two dinners or freeze half flat.",
+      "macroFit": "Lean beef plus whole-wheat pasta makes a post-workout-friendly dinner; Jmo gets a measured pasta bowl and an extra vegetable load.",
+      "macroPerServing": {
+        "calories": 525,
+        "protein": 45,
+        "carbs": 57,
+        "fat": 13
+      },
+      "image": "https://source.unsplash.com/900x675/?beef,whole-wheat-pasta,vegetables",
+      "ingredients": [
+        {
+          "name": "93% lean ground beef",
+          "quantity": 2,
           "unit": "lb"
+        },
+        {
+          "name": "Whole-wheat pasta, dry",
+          "quantity": 14,
+          "unit": "oz"
         },
         {
           "name": "Zucchini",
@@ -878,9 +740,9 @@
           "unit": "each"
         },
         {
-          "name": "Bell peppers",
-          "quantity": 2,
-          "unit": "each"
+          "name": "Mushrooms",
+          "quantity": 12,
+          "unit": "oz"
         },
         {
           "name": "Baby spinach",
@@ -888,21 +750,87 @@
           "unit": "bag"
         },
         {
-          "name": "Salsa",
+          "name": "No-sugar-added marinara",
           "quantity": 1,
           "unit": "jar"
         },
         {
-          "name": "Taco seasoning, cumin, lime",
+          "name": "Garlic, Italian seasoning",
           "quantity": 1,
           "unit": "set"
         }
       ],
       "instructions": [
-        "Roast diced sweet potatoes until browned.",
-        "Brown beef with taco seasoning; drain very well before adding zucchini and peppers.",
-        "Fold spinach into the skillet until wilted.",
-        "Serve over sweet potato with salsa and lime; keep Jmo to a 4 oz cooked beef serving."
+        "Cook pasta just until al dente.",
+        "Brown beef with garlic and Italian seasoning; add mushrooms and zucchini.",
+        "Stir in marinara and spinach until wilted, then fold in pasta.",
+        "Plate a measured pasta portion with a 4 oz cooked beef serving and extra vegetables."
+      ]
+    },
+    {
+      "id": "meal-005",
+      "name": "HT Lemon Chicken Quinoa Power Bowls",
+      "store": "Harris Teeter",
+      "salePrice": "Boneless chicken breast value pack: $2.59/lb, Dec 23\u201329 public NC ad; confirm Belmont/VIC terms",
+      "proteinType": "chicken",
+      "protein": "Boneless skinless chicken breast",
+      "proteinOzPerServing": 5,
+      "vegetable": "Roasted cauliflower, peppers, romaine, and cucumber",
+      "carb": "Quinoa and pinto beans",
+      "servings": 5,
+      "prepTime": 30,
+      "estimatedCost": 25,
+      "dealHighlight": "Second chicken option that uses the verified HT value pack without getting boring.",
+      "macroFit": "Lean chicken and beans make it easy to hit dinner protein while quinoa supplies controlled training-day carbs.",
+      "macroPerServing": {
+        "calories": 500,
+        "protein": 50,
+        "carbs": 54,
+        "fat": 10
+      },
+      "image": "https://source.unsplash.com/900x675/?chicken,quinoa,power-bowl",
+      "ingredients": [
+        {
+          "name": "Boneless skinless chicken breast",
+          "quantity": 2.5,
+          "unit": "lb"
+        },
+        {
+          "name": "Quinoa, dry",
+          "quantity": 1.5,
+          "unit": "cups"
+        },
+        {
+          "name": "Pinto beans",
+          "quantity": 2,
+          "unit": "cans"
+        },
+        {
+          "name": "Cauliflower",
+          "quantity": 1,
+          "unit": "large head"
+        },
+        {
+          "name": "Bell peppers",
+          "quantity": 3,
+          "unit": "each"
+        },
+        {
+          "name": "Romaine hearts",
+          "quantity": 2,
+          "unit": "packs"
+        },
+        {
+          "name": "Cucumbers, lemon, garlic, cumin",
+          "quantity": 1,
+          "unit": "set"
+        }
+      ],
+      "instructions": [
+        "Roast cauliflower and peppers with measured oil.",
+        "Cook quinoa and warm pinto beans.",
+        "Season chicken with lemon, garlic, and cumin; grill or skillet-cook until done.",
+        "Build bowls with romaine, cucumber, quinoa, beans, vegetables, and 5 oz cooked chicken."
       ]
     }
   ]
